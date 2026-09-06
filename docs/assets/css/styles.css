@@ -30,7 +30,7 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
 body {
     font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif;
@@ -424,7 +424,8 @@ html.no-motion .orb, html.no-motion .marquee-track, html.no-motion h1 em { anima
     .marquee-group span { font-size: 1.1rem; padding: 0 0.9rem; }
     .services-grid { grid-template-columns: 1fr; }
     .service:first-child { grid-column: span 1; }
-    .service:first-child .bezel-core { flex-direction: column; }
+    .service:first-child .bezel-core { flex-direction: column; flex-wrap: nowrap; }
+    .service:first-child .bezel-core > * { flex: 0 1 auto; min-width: 0; }
     .bezel { border-radius: var(--radius-lg); padding: 0.4rem; }
     .bezel-core { border-radius: calc(var(--radius-lg) - 0.4rem); padding: 1.35rem; }
     .proof { grid-template-columns: 1fr 1fr; }

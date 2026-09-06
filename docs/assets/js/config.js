@@ -18,7 +18,7 @@ const portfolioConfig = {
 
     strings: {
         "meta.title": { en: "Rodrigo Quintanilla — Azure Solutions Architect & Microsoft Fabric consultant", es: "Rodrigo Quintanilla — Arquitecto de soluciones Azure y consultor Microsoft Fabric" },
-        "meta.description": { en: "Azure Solutions Architect Expert based in Santiago, Chile. Assessments, migrations, capacity sizing and cloud architecture for Azure and Microsoft Fabric, delivered read-only and with evidence leadership can act on.", es: "Azure Solutions Architect Expert en Santiago, Chile. Assessments, migraciones, dimensionamiento de capacidad y arquitectura cloud para Azure y Microsoft Fabric, en solo lectura y con evidencia sobre la que dirección puede actuar." },
+        "meta.description": { en: "Azure and Microsoft Fabric consulting from Santiago, Chile. Platform assessments, migration planning and capacity sizing backed by usage data and clear recommendations.", es: "Consultoría Azure y Microsoft Fabric desde Santiago, Chile. Diagnóstico de plataformas, planificación de migraciones y dimensionamiento con datos de consumo real." },
         "skip": { en: "Skip to content", es: "Saltar al contenido" },
         "nav.services": { en: "Services", es: "Servicios" },
         "nav.approach": { en: "How I work", es: "Cómo trabajo" },
@@ -28,11 +28,11 @@ const portfolioConfig = {
         "lang.switch": { en: "Cambiar a español", es: "Switch to English" },
 
         "hero.eyebrow": { en: "Azure Solutions Architect Expert · Santiago, Chile", es: "Azure Solutions Architect Expert · Santiago, Chile" },
-        "hero.h1.a": { en: "I help organizations", es: "Ayudo a organizaciones a" },
-        "hero.h1.b": { en: "see, move and right‑size", es: "ver, mover y dimensionar" },
-        "hero.h1.c": { en: "their Azure & Fabric platforms.", es: "sus plataformas Azure y Fabric." },
-        "hero.lead": { en: "Independent architect with more than five years on Microsoft Azure, working with banks, retailers, insurers and industrial companies. I assess data platforms, lead migrations to Microsoft Fabric and size capacity with real consumption data — always read-only first, always with evidence your leadership can decide on. On the side, I design and ship native Apple apps.", es: "Arquitecto independiente con más de cinco años en Microsoft Azure, trabajando con bancos, retailers, aseguradoras e industria. Evalúo plataformas de datos, lidero migraciones a Microsoft Fabric y dimensiono capacidad con consumo real — siempre en solo lectura primero, siempre con evidencia sobre la que dirección puede decidir. Además, diseño y publico apps nativas para Apple." },
-        "hero.cta": { en: "See what I do", es: "Ver qué hago" },
+        "hero.h1.a": { en: "Rodrigo Quintanilla", es: "Rodrigo Quintanilla" },
+        "hero.h1.b": { en: "Azure architecture", es: "Arquitectura Azure" },
+        "hero.h1.c": { en: "& Microsoft Fabric consulting", es: "y consultoría Microsoft Fabric" },
+        "hero.lead": { en: "I assess data platforms, plan migrations and size capacity using real usage data. With more than five years of Azure experience, I turn technical findings into clear priorities for your team. Every engagement starts with a read-only assessment; changes require your approval.", es: "Evalúo plataformas de datos, planifico migraciones y dimensiono capacidades con datos de consumo real. Con más de cinco años de experiencia en Azure, traduzco los hallazgos técnicos en prioridades claras para tu equipo. Primero evalúo sin modificar tu entorno; los cambios requieren tu aprobación." },
+        "hero.cta": { en: "Explore services", es: "Ver servicios" },
         "hero.cta2": { en: "Talk on LinkedIn", es: "Hablemos por LinkedIn" },
         "hero.card.role": { en: "Azure Solutions Architect Expert", es: "Azure Solutions Architect Expert" },
         "hero.card.based": { en: "Santiago, Chile · working remotely with LATAM & US teams", es: "Santiago, Chile · trabajo remoto con equipos de LATAM y EE. UU." },
@@ -42,13 +42,13 @@ const portfolioConfig = {
         "proof.apps": { en: "apps live on the App Store", es: "apps publicadas en el App Store" },
 
         "services.eyebrow": { en: "Services", es: "Servicios" },
-        "services.title": { en: "What I can do for your platform.", es: "Qué puedo hacer por tu plataforma." },
-        "services.subtitle": { en: "Eight ways I usually help. Each starts read-only, is scoped in writing and ends with something your team can act on the same week.", es: "Ocho formas en que suelo ayudar. Cada una empieza en solo lectura, se acota por escrito y termina con algo que tu equipo puede aplicar la misma semana." },
-        "services.cta": { en: "Ask about this", es: "Consultar por esto" },
+        "services.title": { en: "A clear plan for your next platform decision.", es: "Un plan claro para tu próxima decisión tecnológica." },
+        "services.subtitle": { en: "From an initial assessment to implementation support. We agree on scope, deliverables and timing before work begins.", es: "Desde el diagnóstico inicial hasta el acompañamiento en la implementación. Acordamos el alcance, los entregables y los plazos antes de comenzar." },
+        "services.cta": { en: "Discuss this service", es: "Consultar este servicio" },
 
         "approach.eyebrow": { en: "How I work", es: "Cómo trabajo" },
-        "approach.title": { en: "Read-only first. Evidence always.", es: "Primero solo lectura. Siempre evidencia." },
-        "approach.subtitle": { en: "The same four steps behind every engagement — proven across banking, retail, insurance and industry, and designed so nothing in your environment changes until you decide.", es: "Los mismos cuatro pasos detrás de cada trabajo — probados en banca, retail, seguros e industria, y diseñados para que nada en tu ambiente cambie hasta que tú lo decidas." },
+        "approach.title": { en: "Assess first. Decide with evidence.", es: "Primero evaluar. Después decidir con evidencia." },
+        "approach.subtitle": { en: "Four steps to understand your platform, prioritize risks and agree on a plan. You approve any changes before implementation.", es: "Cuatro pasos para conocer tu plataforma, priorizar riesgos y acordar un plan. Tú apruebas cualquier cambio antes de su implementación." },
 
         "guarantees.title": { en: "What you can count on", es: "Con qué puedes contar" },
 
@@ -56,20 +56,20 @@ const portfolioConfig = {
         "sectors.title": { en: "Industries I have worked with", es: "Industrias en las que he trabajado" },
 
         "credentials.eyebrow": { en: "Credentials", es: "Credenciales" },
-        "credentials.title": { en: "Certified where it matters — and I ship.", es: "Certificado donde importa — y además construyo." },
-        "credentials.subtitle": { en: "Expert and associate Microsoft credentials in architecture, data and administration, plus native apps I design, build and publish myself.", es: "Credenciales Microsoft Expert y Associate en arquitectura, datos y administración, más apps nativas que diseño, construyo y publico yo mismo." },
+        "credentials.title": { en: "Certifications and published products.", es: "Certificaciones y productos publicados." },
+        "credentials.subtitle": { en: "Microsoft certifications in architecture, data and administration, complemented by native Apple apps I design, develop and maintain.", es: "Certificaciones Microsoft en arquitectura, datos y administración, junto con aplicaciones nativas para Apple que diseño, desarrollo y mantengo." },
         "credentials.more": { en: "Show all {{n}} certifications", es: "Ver las {{n}} certificaciones" },
         "credentials.less": { en: "Show fewer", es: "Ver menos" },
         "credentials.apps": { en: "Products on the App Store", es: "Productos en el App Store" },
         "credentials.appcta": { en: "View on the App Store", es: "Ver en el App Store" },
 
         "contact.eyebrow": { en: "Next step", es: "Siguiente paso" },
-        "contact.title": { en: "Tell me where your platform hurts.", es: "Cuéntame dónde te duele la plataforma." },
-        "contact.text": { en: "A 30-minute conversation is usually enough to know whether the right first move is a quick scan, a full assessment or a migration plan — and to agree scope and timing.", es: "Con 30 minutos normalmente basta para saber si el primer paso es un quick scan, un assessment completo o un plan de migración — y acordar alcance y tiempos." },
+        "contact.title": { en: "Let's discuss your next project.", es: "Hablemos de tu próximo proyecto." },
+        "contact.text": { en: "Tell me what you need to assess, migrate or improve. In an initial conversation, we can review your goals and constraints and identify a practical next step.", es: "Cuéntame qué necesitas evaluar, migrar o mejorar. En una primera conversación revisamos tus objetivos y restricciones para definir el siguiente paso." },
         "contact.cta": { en: "Message me on LinkedIn", es: "Escríbeme por LinkedIn" },
         "contact.cta2": { en: "GitHub", es: "GitHub" },
         "footer.text": { en: "© {{year}} Rodrigo Quintanilla · Azure Solutions Architect Expert · Santiago, Chile", es: "© {{year}} Rodrigo Quintanilla · Azure Solutions Architect Expert · Santiago, Chile" },
-        "services.quickwins": { en: "Quick wins", es: "Quick wins" }
+        "services.quickwins": { en: "Deliverables", es: "Entregables" }
     },
 
     proof: [
@@ -84,7 +84,7 @@ const portfolioConfig = {
         { en: "Microsoft Fabric", es: "Microsoft Fabric" },
         { en: "Azure architecture", es: "Arquitectura Azure" },
         { en: "FinOps", es: "FinOps" },
-        { en: "Read-only assessments", es: "Assessments de solo lectura" }
+        { en: "Platform assessments", es: "Diagnóstico de plataformas" }
     ],
 
     // Cinta de tecnologías bajo el hero (se repite en bucle)
@@ -94,99 +94,99 @@ const portfolioConfig = {
     services: [
         {
             num: "01",
-            title: { en: "Fabric & Power BI current-state assessment", es: "Assessment de estado actual en Fabric y Power BI" },
-            description: { en: "A read-only radiography of your estate — capacities, workspaces, who has access to what, what is failing and what it costs — ranked by business impact and written for leadership.", es: "Una radiografía de solo lectura de tu ambiente — capacidades, workspaces, quién accede a qué, qué falla y cuánto cuesta — priorizada por impacto de negocio y escrita para dirección." },
+            title: { en: "Fabric & Power BI assessment", es: "Diagnóstico de Fabric y Power BI" },
+            description: { en: "Understand your platform's current state: capacity, workspaces, access, refresh failures and costs. A read-only review with findings prioritized by business impact.", es: "Conoce el estado de tu plataforma: capacidades, espacios de trabajo, accesos, fallas de actualización y costos. Una revisión sin cambios en tu entorno, priorizada por impacto de negocio." },
             quickwins: [
-                { en: "A single, trusted inventory of everything you run", es: "Un único inventario confiable de todo lo que operas" },
-                { en: "Broken refreshes and orphaned access surfaced in days", es: "Refrescos rotos y accesos huérfanos detectados en días" },
-                { en: "A 90-day roadmap your team can start on Monday", es: "Un roadmap a 90 días que tu equipo puede empezar el lunes" }
+                { en: "Inventory of the platform components in scope", es: "Inventario de los componentes incluidos en el alcance" },
+                { en: "Refresh failures and access risks to address", es: "Fallas de actualización y riesgos de acceso por resolver" },
+                { en: "Prioritized action plan with supporting evidence", es: "Plan de acción priorizado y respaldado con evidencia" }
             ]
         },
         {
             num: "02",
             title: { en: "Migration to Microsoft Fabric", es: "Migración a Microsoft Fabric" },
-            description: { en: "Planning, rebalancing and execution of the move from Power BI Premium to Fabric capacities, with before/after evidence that proves nothing but the capacity changed.", es: "Planificación, rebalanceo y ejecución del paso de Power BI Premium a capacidades Fabric, con evidencia antes/después que demuestra que solo cambió la capacidad." },
+            description: { en: "Plan and execute the move from Power BI Premium to Fabric capacities. Validate content, permissions and schedules before and after each migration stage.", es: "Planifica y ejecuta el paso de Power BI Premium a capacidades Fabric, con validación de contenido, permisos y programaciones antes y después de cada etapa." },
             quickwins: [
-                { en: "Clear capacity plan before the first workspace moves", es: "Plan de capacidades claro antes de mover el primer workspace" },
-                { en: "Zero surprises on content, permissions or schedules", es: "Cero sorpresas en contenido, permisos o programaciones" },
-                { en: "Sign-off report your stakeholders can audit", es: "Informe de cierre que tus stakeholders pueden auditar" }
+                { en: "Capacity allocation and migration sequence", es: "Distribución de capacidades y secuencia de migración" },
+                { en: "Before-and-after validation of the agreed scope", es: "Validación del alcance acordado antes y después" },
+                { en: "Completion report with results and outstanding items", es: "Informe de cierre con resultados y pendientes" }
             ]
         },
         {
             num: "03",
             title: { en: "Capacity sizing & FinOps", es: "Dimensionamiento de capacidad y FinOps" },
-            description: { en: "Real consumption telemetry turned into a quantified verdict — keep, grow or optimize — before you commit to a renewal or upgrade.", es: "Telemetría de consumo real convertida en un veredicto cuantificado — mantener, crecer u optimizar — antes de comprometer una renovación o upgrade." },
+            description: { en: "Decide whether to retain, increase or optimize capacity using observed consumption, peak demand and operational constraints.", es: "Decide si conviene mantener, ampliar u optimizar la capacidad según el consumo observado, los picos de demanda y las necesidades de operación." },
             quickwins: [
-                { en: "Know within two weeks if you are over- or under-provisioned", es: "Saber en dos semanas si estás sobre o subdimensionado" },
-                { en: "Top consumers identified and prioritized for refactor", es: "Principales consumidores identificados y priorizados para refactor" },
-                { en: "A number you can take to procurement", es: "Una cifra que puedes llevar a compras" }
+                { en: "Capacity recommendation with assumptions and limits", es: "Recomendación de capacidad con supuestos y límites" },
+                { en: "Highest-consuming workloads and optimization priorities", es: "Cargas de mayor consumo y prioridades de optimización" },
+                { en: "Cost scenarios to support budget decisions", es: "Escenarios de costo para respaldar el presupuesto" }
             ]
         },
         {
             num: "04",
             title: { en: "Azure architecture & landing zones", es: "Arquitectura Azure y landing zones" },
-            description: { en: "Cloud Adoption and Well-Architected frameworks applied to your reality: identity, network, security and cost guardrails that pass audit, delivered as architecture and infrastructure as code.", es: "Cloud Adoption y Well-Architected Framework aplicados a tu realidad: identidad, red, seguridad y controles de costo que pasan auditoría, entregados como arquitectura e infraestructura como código." },
+            description: { en: "Design an Azure foundation for your workload: identity, networking, security and cost controls, guided by the Cloud Adoption and Well-Architected frameworks.", es: "Diseña una base Azure para tus cargas de trabajo: identidad, redes, seguridad y controles de costo, con los marcos Cloud Adoption y Well-Architected como referencia." },
             quickwins: [
-                { en: "Architecture decisions documented and defensible", es: "Decisiones de arquitectura documentadas y defendibles" },
-                { en: "Guardrails that stop cost and security drift early", es: "Controles que frenan la deriva de costo y seguridad a tiempo" },
-                { en: "An IaC baseline your team can extend", es: "Una base IaC que tu equipo puede extender" }
+                { en: "Architecture diagrams and documented decisions", es: "Diagramas y decisiones de arquitectura documentadas" },
+                { en: "Proposed security and cost controls", es: "Propuesta de controles de seguridad y costos" },
+                { en: "Infrastructure-as-code baseline for your team", es: "Base de infraestructura como código para tu equipo" }
             ]
         },
         {
             num: "05",
-            title: { en: "Azure security & governance posture review", es: "Revisión de postura de seguridad y gobierno en Azure" },
-            description: { en: "A read-only review of identity, access, policies and exposure across your subscriptions — Entra ID, RBAC, Defender findings, network exposure and policy compliance — prioritized by risk and mapped to the Well-Architected security pillar.", es: "Una revisión de solo lectura de identidad, accesos, políticas y exposición en tus suscripciones — Entra ID, RBAC, hallazgos de Defender, exposición de red y cumplimiento de políticas — priorizada por riesgo y mapeada al pilar de seguridad de Well-Architected." },
+            title: { en: "Azure security & governance review", es: "Seguridad y gobierno en Azure" },
+            description: { en: "Review identities, permissions, policies and resource exposure without changing your environment. Prioritize findings by risk and align recommendations with the Well-Architected security pillar.", es: "Revisa identidades, permisos, políticas y exposición de recursos sin modificar tu entorno. Los hallazgos se priorizan por riesgo, con recomendaciones alineadas al pilar de seguridad de Well-Architected." },
             quickwins: [
-                { en: "Over-privileged identities and stale credentials found in days", es: "Identidades sobre-privilegiadas y credenciales vencidas detectadas en días" },
-                { en: "Public exposure and missing encryption listed by resource", es: "Exposición pública y cifrado faltante listados por recurso" },
-                { en: "A remediation plan ranked by risk, not by noise", es: "Un plan de remediación ordenado por riesgo, no por ruido" }
+                { en: "Review of excessive permissions and credential risks", es: "Revisión de permisos excesivos y riesgos en credenciales" },
+                { en: "Resource-level exposure and protection findings", es: "Hallazgos de exposición y protección por recurso" },
+                { en: "Remediation plan prioritized by risk", es: "Plan de remediación priorizado por riesgo" }
             ]
         },
         {
             num: "06",
             title: { en: "Azure migration & subscription consolidation", es: "Migración y consolidación de suscripciones Azure" },
-            description: { en: "Inventory, mobility analysis and a costed plan to move workloads into Azure or between subscriptions and tenants — what moves as-is, what must be recreated, and in which order.", es: "Inventario, análisis de movilidad y plan costeado para mover cargas a Azure o entre suscripciones y tenants — qué se mueve tal cual, qué debe recrearse y en qué orden." },
+            description: { en: "Plan workload moves to Azure or across subscriptions and tenants. Identify dependencies, migration constraints and resources that need to be recreated.", es: "Planifica el traslado de cargas a Azure o entre suscripciones y directorios. Identifica dependencias, restricciones de migración y recursos que deben recrearse." },
             quickwins: [
-                { en: "A resource-by-resource mobility matrix", es: "Una matriz de movilidad recurso por recurso" },
-                { en: "Effort and risk estimated before anyone touches production", es: "Esfuerzo y riesgo estimados antes de tocar producción" },
-                { en: "Wave plan with rollback points", es: "Plan por olas con puntos de retorno" }
+                { en: "Migration feasibility matrix by resource", es: "Matriz de viabilidad de migración por recurso" },
+                { en: "Effort, cost and risk estimates", es: "Estimación de esfuerzo, costos y riesgos" },
+                { en: "Phased plan with validation and recovery steps", es: "Plan por etapas con validación y recuperación" }
             ]
         },
         {
             num: "07",
-            title: { en: "Data platform & governed reporting", es: "Plataforma de datos y reportería gobernada" },
-            description: { en: "Lakehouse and medallion design on Fabric, a Gold layer your Power BI can trust, and reporting platforms deployed reproducibly with CI/CD.", es: "Diseño lakehouse y medallón en Fabric, una capa Gold en la que tu Power BI confía y plataformas de reportería desplegadas de forma reproducible con CI/CD." },
+            title: { en: "Data platforms & governed reporting", es: "Plataformas de datos y gobierno de reportes" },
+            description: { en: "Design lakehouse and medallion architectures in Fabric, with a curated Gold layer for Power BI and version-controlled deployment processes.", es: "Diseña arquitecturas lakehouse y medallón en Fabric, con una capa Gold de datos preparados para Power BI y procesos de despliegue con control de versiones." },
             quickwins: [
-                { en: "One source of truth instead of one per team", es: "Una fuente de verdad en vez de una por equipo" },
-                { en: "Reports that stop breaking when data changes", es: "Reportes que dejan de romperse cuando cambian los datos" },
-                { en: "Deployments you can repeat, not redo", es: "Despliegues que se repiten, no se rehacen" }
+                { en: "Shared data architecture and ownership definitions", es: "Arquitectura de datos compartida y responsables definidos" },
+                { en: "Data quality and reporting validation criteria", es: "Criterios de calidad de datos y validación de reportes" },
+                { en: "Repeatable deployment workflow with CI/CD", es: "Flujo de despliegue reproducible con CI/CD" }
             ]
         },
         {
             num: "08",
-            title: { en: "Fractional architect & team enablement", es: "Arquitecto fraccional y habilitación de equipos" },
-            description: { en: "Ongoing architecture reviews, standards and mentoring a few hours a week, so your team ships with confidence without a full-time hire.", es: "Revisiones de arquitectura, estándares y mentoría continuas unas horas a la semana, para que tu equipo entregue con confianza sin una contratación full-time." },
+            title: { en: "Architecture advisory & team mentoring", es: "Asesoría de arquitectura y mentoría" },
+            description: { en: "Ongoing technical guidance without a full-time hire. Architecture reviews, standards and mentoring with a schedule tailored to your team's needs.", es: "Acompañamiento técnico continuo sin una contratación a tiempo completo. Revisiones de arquitectura, estándares y mentoría con una dedicación acordada según las necesidades de tu equipo." },
             quickwins: [
-                { en: "A senior second opinion before costly decisions", es: "Una segunda opinión senior antes de decisiones costosas" },
-                { en: "Standards and playbooks the team actually uses", es: "Estándares y playbooks que el equipo realmente usa" },
-                { en: "Fewer escalations, faster reviews", es: "Menos escalamientos, revisiones más rápidas" }
+                { en: "Technical review of key architecture decisions", es: "Revisión técnica de decisiones clave de arquitectura" },
+                { en: "Practical standards and operating guides", es: "Estándares prácticos y guías de operación" },
+                { en: "Working sessions and knowledge transfer", es: "Sesiones de trabajo y transferencia de conocimiento" }
             ]
         }
     ],
 
     approach: [
-        { num: "01", title: { en: "Scope & consent", es: "Alcance y consentimiento" }, text: { en: "We agree in writing what is in scope and which minimal read-only access I get. Nothing starts before that.", es: "Acordamos por escrito el alcance y el acceso mínimo de solo lectura. Nada empieza antes." } },
-        { num: "02", title: { en: "Read-only discovery", es: "Levantamiento de solo lectura" }, text: { en: "Automated, reproducible collection through the platform's own administration tooling. Zero changes to your environment.", es: "Recolección automatizada y reproducible con las herramientas de administración de la plataforma. Cero cambios en tu ambiente." } },
-        { num: "03", title: { en: "Evidence & findings", es: "Evidencia y hallazgos" }, text: { en: "Every finding is tied to data you can audit, rated by business impact — not by how technical it sounds.", es: "Cada hallazgo se apoya en datos auditables y se prioriza por impacto de negocio — no por lo técnico que suene." } },
-        { num: "04", title: { en: "Decision & roadmap", es: "Decisión y roadmap" }, text: { en: "An executive summary for leadership, a technical annex for engineers, and a plan your team can execute — with me or without me.", es: "Resumen ejecutivo para dirección, anexo técnico para ingeniería y un plan que tu equipo puede ejecutar — conmigo o sin mí." } }
+        { num: "01", title: { en: "Scope & authorization", es: "Alcance y autorización" }, text: { en: "We document the objectives, deliverables and minimum access required before work begins.", es: "Definimos por escrito los objetivos, los entregables y los accesos mínimos necesarios antes de comenzar." } },
+        { num: "02", title: { en: "Read-only assessment", es: "Evaluación de solo lectura" }, text: { en: "I collect information using the platform's administration tools, without changing the configuration of your environment.", es: "Recopilo información con las herramientas de administración de la plataforma, sin modificar la configuración de tu entorno." } },
+        { num: "03", title: { en: "Analysis & priorities", es: "Análisis y prioridades" }, text: { en: "Findings are supported by verifiable data and prioritized by risk, business impact and effort to address them.", es: "Los hallazgos se respaldan con datos verificables y se priorizan por riesgo, impacto de negocio y esfuerzo de resolución." } },
+        { num: "04", title: { en: "Recommendations & action plan", es: "Recomendaciones y plan de acción" }, text: { en: "You receive an executive summary, technical detail and a plan with clear next steps. Implementation is agreed and authorized separately.", es: "Recibes un resumen ejecutivo, el detalle técnico y un plan con próximos pasos claros. La implementación se acuerda y autoriza por separado." } }
     ],
 
     guarantees: [
-        { en: "Read-only by default — nothing changes until you approve it", es: "Solo lectura por defecto — nada cambia hasta que lo apruebas" },
+        { en: "Read-only assessment; changes require your approval", es: "Evaluación de solo lectura; los cambios requieren tu aprobación" },
         { en: "Written scope, consent and minimal access for every engagement", es: "Alcance, consentimiento y acceso mínimo por escrito en cada servicio" },
-        { en: "Evidence you can audit, not opinions", es: "Evidencia auditable, no opiniones" },
+        { en: "Recommendations backed by verifiable evidence", es: "Recomendaciones respaldadas con evidencia verificable" },
         { en: "One report for executives, one annex for engineers", es: "Un informe para dirección, un anexo para ingeniería" },
-        { en: "Your data stays yours: identifiers never leave the engagement", es: "Tus datos siguen siendo tuyos: los identificadores no salen del servicio" }
+        { en: "Confidential handling of your organization's information", es: "Tratamiento confidencial de la información de tu organización" }
     ],
 
     sectors: [
@@ -210,8 +210,8 @@ const portfolioConfig = {
 
     apps: [
         { title: "Safeplace", tagline: { en: "Private vault for files, photos and videos — on-device encryption, zero servers.", es: "Bóveda privada para archivos, fotos y videos — cifrado en el dispositivo, sin servidores." }, platform: "iOS", icon: "assets/img/apps/safeplace.png", url: "https://apps.apple.com/us/app/safeplace-vault/id6761115917" },
-        { title: "FlowImage", tagline: { en: "Image converter for macOS, iPhone and iPad from one SwiftUI codebase.", es: "Conversor de imágenes para macOS, iPhone y iPad desde una sola base SwiftUI." }, platform: "macOS · iOS · iPadOS", icon: "assets/img/apps/flowimage.png", url: "https://apps.apple.com/us/app/flowimagemac/id6761324168?mt=12" },
-        { title: "Time2Split", tagline: { en: "Split expenses with OCR receipt scanning and smart settlement, fully on-device.", es: "Divide gastos con escaneo OCR de boletas y liquidación inteligente, todo en el dispositivo." }, platform: "iOS", icon: "assets/img/apps/time2split.png", url: "https://apps.apple.com/us/app/time2split/id6761983454" }
+        { title: "FlowImage", tagline: { en: "Convert and resize images on your Mac, iPhone or iPad.", es: "Convierte imágenes y ajusta su tamaño en tu Mac, iPhone o iPad." }, platform: "macOS · iOS · iPadOS", icon: "assets/img/apps/flowimage.png", url: "https://apps.apple.com/us/app/flowimagemac/id6761324168?mt=12" },
+        { title: "Time2Split", tagline: { en: "Scan receipts, split group expenses and calculate who owes whom, all on your device.", es: "Escanea boletas, divide gastos en grupo y calcula quién debe a quién, todo en tu dispositivo." }, platform: "iOS", icon: "assets/img/apps/time2split.png", url: "https://apps.apple.com/us/app/time2split/id6761983454" }
     ],
 
     metadata: { version: "2.0.0", lastUpdated: "2026-09-02" }
