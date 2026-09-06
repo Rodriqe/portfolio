@@ -28,10 +28,9 @@ const portfolioConfig = {
         "lang.switch": { en: "Cambiar a español", es: "Switch to English" },
 
         "hero.eyebrow": { en: "Azure Solutions Architect Expert · Santiago, Chile", es: "Azure Solutions Architect Expert · Santiago, Chile" },
-        "hero.h1.a": { en: "Rodrigo Quintanilla", es: "Rodrigo Quintanilla" },
         "hero.h1.b": { en: "Azure architecture", es: "Arquitectura Azure" },
         "hero.h1.c": { en: "& Microsoft Fabric consulting", es: "y consultoría Microsoft Fabric" },
-        "hero.lead": { en: "I assess data platforms, plan migrations and size capacity using real usage data. With more than five years of Azure experience, I turn technical findings into clear priorities for your team. Every engagement starts with a read-only assessment; changes require your approval.", es: "Evalúo plataformas de datos, planifico migraciones y dimensiono capacidades con datos de consumo real. Con más de cinco años de experiencia en Azure, traduzco los hallazgos técnicos en prioridades claras para tu equipo. Primero evalúo sin modificar tu entorno; los cambios requieren tu aprobación." },
+        "hero.lead": { en: "I help organizations assess, modernize and optimize their Azure and Microsoft Fabric platforms. I combine architecture, usage analysis and migration planning to turn business needs into well-informed technical decisions.", es: "Ayudo a las organizaciones a evaluar, modernizar y optimizar sus plataformas en Azure y Microsoft Fabric. Combino arquitectura, análisis de consumo y planificación de migraciones para convertir necesidades de negocio en decisiones técnicas bien fundamentadas." },
         "hero.cta": { en: "Explore services", es: "Ver servicios" },
         "hero.cta2": { en: "Talk on LinkedIn", es: "Hablemos por LinkedIn" },
         "hero.card.role": { en: "Azure Solutions Architect Expert", es: "Azure Solutions Architect Expert" },
