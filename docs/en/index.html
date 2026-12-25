@@ -263,6 +263,7 @@ form .small{font-size:14px;color:var(--muted);margin-top:12px}
 .form-ok:empty{display:none}
 .form-ok{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:4px;background:var(--soft)}
 .form-ok textarea{margin-top:8px}
+.form-ok .acciones{margin-top:12px}
 
 footer{background:var(--ink);color:#C9D4E0;padding:40px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
@@ -966,6 +967,12 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   }
   ['c-horas', 'c-costo', 'c-pct'].forEach(function (id) { $(id).addEventListener('input', calc); });
   calc();
+  var tituloOriginal = document.title;
+  function tituloCalc() {
+    var cambio = ['c-horas', 'c-costo', 'c-pct'].some(function (id) { return $(id).value !== $(id).defaultValue; });
+    var anio = Math.round(+$('c-horas').value * +$('c-pct').value / 100 * 12);
+    return cambio && anio > 0 ? '{h} h a year to reclaim | Rodrigo Quintanilla'.replace('{h}', fmt.format(anio)) : '';
+  }
 
   var LI = 'https://www.linkedin.com/in/rigoqe/';
   var form = $('contact-form'), ok = $('form-ok');
@@ -979,9 +986,10 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
     ok.innerHTML = '';
     var p = document.createElement('p'), a = document.createElement('a');
     a.href = LI; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'open LinkedIn';
+    a.addEventListener('click', function () { pendiente = t; });
     if (copied) {
       p.append('Message copied. Paste it into a conversation with me on LinkedIn. If LinkedIn did not open, use this link: ', a, '.');
-      ok.append(p); window.open(LI, '_blank', 'noopener');
+      ok.append(p); pendiente = t; window.open(LI, '_blank', 'noopener');
     } else {
       p.append('The message could not be copied automatically. Select it here, copy it and paste it into LinkedIn (', a, '):');
       var ta = document.createElement('textarea'); ta.readOnly = true; ta.value = t; ta.setAttribute('aria-label', 'Message to copy');
@@ -989,6 +997,34 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
     }
     ok.focus();
   }
+  var pendiente = null, salio = false;
+  function botonAviso(txt, cls, fn) { var b = document.createElement('button'); b.type = 'button'; b.className = cls; b.textContent = txt; b.addEventListener('click', fn); return b; }
+  function aviso(t) {
+    ok.innerHTML = '';
+    var p = document.createElement('p'), fila = document.createElement('div'); fila.className = 'acciones';
+    p.textContent = 'Were you able to send your message? If not, copy it again.';
+    fila.append(botonAviso('Copy again', 'btn sm', function () {
+      var b = this;
+      function bien() { p.textContent = 'Message copied again. Paste it into your LinkedIn conversation.'; }
+      function mal() {
+        p.textContent = 'It could not be copied automatically. Select the text and copy it:';
+        if (!ok.querySelector('textarea')) { var ta = document.createElement('textarea'); ta.readOnly = true; ta.value = t; ta.setAttribute('aria-label', 'Message to copy'); ok.insertBefore(ta, fila); }
+      }
+      var copiado = copySync(t); b.focus();
+      if (copiado) return bien();
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(bien, mal); else mal();
+    }), botonAviso('Close', 'btn quiet sm', function () { var f = document.activeElement === this; ok.innerHTML = ''; if (f) $('f-msg').focus(); }));
+    ok.append(p, fila);
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      if (pendiente) salio = true;
+      var tc = tituloCalc(); if (tc) document.title = tc;
+    } else {
+      document.title = tituloOriginal;
+      if (salio && pendiente) { var t = pendiente; pendiente = null; salio = false; aviso(t); }
+    }
+  });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var n = $('f-nombre'), m = $('f-msg');
